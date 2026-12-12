@@ -1,9 +1,0 @@
-{
-  "name": "NutriTrack",
-  "short_name": "NutriTrack",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#101820",
-  "theme_color": "#101820",
-  "description": "Registro nutricional y de calorías"
-}
